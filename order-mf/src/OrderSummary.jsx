@@ -43,6 +43,8 @@ export default function OrderSummary() {
   const { data, loading, refetch } = useQuery(ORDERS_FOR_CUSTOMER, {
     variables: { customerId: customer?.id },
     skip: !customer,
+    // fetchPolicy: "cache-and-network",
+    //  pollInterval: 5000,
   });
 
   const [createOrder, { loading: creating }] = useMutation(CREATE_ORDER, {
