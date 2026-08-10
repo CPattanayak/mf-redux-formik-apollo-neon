@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Shell — Customer/Order MF Demo</title>
+    <!-- Runtime config, loaded before the bundle. Points at the deployed
+         Apollo Worker's GraphQL URL. Absolute URL built from the SAME
+         publicPath as the JS bundle (see webpack.*.js's CONFIG_JS_URL) —
+         NOT a plain "/config.js" or relative path. A root-relative path
+         breaks when this app is deployed under a subpath; a relative
+         path breaks with client-side routing (historyApiFallback) if
+         the page loads at a path other than "/". See
+         docs/DEPLOYMENT.md for the full explanation. -->
+    <script src="<%= htmlWebpackPlugin.options.CONFIG_JS_URL %>"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
